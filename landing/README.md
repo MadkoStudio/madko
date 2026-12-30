@@ -1,6 +1,6 @@
-# MADKO Landing
+# Madko Studio Landing
 
-Landing page resmi untuk ekosistem **MADKO** (`madko.id`) — rumah bagi berbagai aplikasi web, utilitas praktis, dan eksperimen digital, dimulai dari **MadTools** (`tools.madko.id`, *Live*) dan **MadExtractor** (*Coming Soon*).
+Landing page resmi untuk ekosistem **Madko Studio** (`madko.id`) — rumah bagi berbagai aplikasi web, utilitas praktis, dan eksperimen digital, dimulai dari **MadTools** (`tools.madko.id`, *Live*) dan **MadExtractor** (*Coming Soon*).
 
 ## Tech Stack
 
@@ -12,7 +12,7 @@ Landing page resmi untuk ekosistem **MADKO** (`madko.id`) — rumah bagi berbaga
 ## Fitur Utama
 
 - **Bilingual (ID / EN):** Dukungan Bahasa Indonesia dan Bahasa Inggris di seluruh halaman melalui `useLanguage`.
-- **Light & Dark Mode:** Tema terang (`#FCFDFD`) dan tema gelap Deep Charcoal (`#1B1918`) dengan warna brand **Madko Sky Blue (`#1D9BF0`)**.
+- **Light & Dark Mode:** Tema terang (`#FCFDFD`) dan tema gelap Deep Charcoal (`#1B1918`) dengan warna brand **Madko Studio Sky Blue (`#1D9BF0`)**.
 - **App Launcher & Command Palette:** Menu launcher 9-titik serta pencarian cepat (`Ctrl+K` / `Cmd+K`) untuk navigasi aplikasi dan halaman.
 - **MadTools Playground:** Pratinjau interaktif simulasi **Kompres PDF** dan **Gabung PDF** langsung di beranda.
 - **Katalog & Dokumen Legal Per Aplikasi:** Halaman `/products`, `/terms`, dan `/privacy` dengan pemisahan cakupan umum dan per aplikasi (`general`, `tools`, `extractor`).

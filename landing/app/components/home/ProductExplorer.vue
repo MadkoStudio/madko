@@ -39,7 +39,7 @@ defineExpose({
       <!-- Explorer Grid: App Selector + Stage Preview -->
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         <!-- Left Column: App Selector Cards + Growing Ecosystem Note -->
-        <div class="lg:col-span-5 space-y-3" role="tablist" aria-label="Aplikasi Madko">
+        <div class="lg:col-span-5 space-y-3" role="tablist" aria-label="Aplikasi Madko Studio">
           <button
             v-for="prod in apps"
             :key="prod.id"

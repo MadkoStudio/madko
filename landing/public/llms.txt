@@ -1,0 +1,20 @@
+# Madko Studio
+
+> Madko Studio (`https://madko.id`) is a creative space and home for practical web apps, utilities, games, and digital experiments built to be lightweight, easy to use, and respectful of user privacy.
+
+## Products
+
+- [MadTools](https://tools.madko.id): Live — 100% local PDF tools & document conversion running directly in the browser via WebAssembly (merge, split, compress, sign, AcroForm forms, and Word/Excel/PPT/image conversion) with zero uploads to external servers.
+- [MadExtractor](https://madko.id/products#extractor): Coming Soon — Offline Android file manager and archive utility supporting ZIP, RAR, 7Z, and TAR.GZ with Extract, Archive, Peek before extract, Partial extract, and Auto delete after extract.
+
+## Pages
+
+- [Home](https://madko.id/): Overview of Madko Studio, featured apps, interactive MadTools preview, and FAQ.
+- [Products Catalog](https://madko.id/products): Detailed catalog of Madko Studio apps and projects.
+- [Terms of Service](https://madko.id/terms): General Terms of Service for Madko Studio and per-app terms for MadTools and MadExtractor.
+- [Privacy Policy](https://madko.id/privacy): General Privacy Policy for Madko Studio and per-app privacy policies for MadTools and MadExtractor.
+
+## Contact
+
+- Email: madkostudio@gmail.com
+- Website: https://madko.id

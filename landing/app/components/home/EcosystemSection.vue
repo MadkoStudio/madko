@@ -14,7 +14,7 @@ const { apps } = useConstellation()
           Satu payung, banyak aplikasi praktis.
         </h2>
         <p class="mt-2 text-muted dark:text-slate-400 text-base sm:text-lg max-w-2xl">
-          Daripada buka banyak situs random yang penuh iklan, Madko mengumpulkan alat kerja yang ringan dan rapi di satu tempat.
+          Daripada buka banyak situs random yang penuh iklan, Madko Studio mengumpulkan alat kerja yang ringan dan rapi di satu tempat.
         </p>
       </div>
 
@@ -90,7 +90,7 @@ const { apps } = useConstellation()
               Perbandingan Santai
             </span>
             <h3 class="font-display text-2xl font-bold text-snow mb-5">
-              Situs utilitas random vs payung Madko
+              Situs utilitas random vs payung Madko Studio
             </h3>
 
             <div class="space-y-4">
@@ -107,7 +107,7 @@ const { apps } = useConstellation()
 
               <div class="p-4 rounded-2xl bg-blue/20 border border-cyan/30">
                 <span class="text-xs font-bold text-cyan uppercase tracking-wider block mb-2">
-                  Pakai payung Madko
+                  Pakai payung Madko Studio
                 </span>
                 <ul class="space-y-1.5 text-sm text-snow font-medium">
                   <li class="flex items-center gap-2">

@@ -47,9 +47,9 @@ onUnmounted(() => {
     <div class="max-w-container mx-auto px-3 sm:px-6">
       <div class="flex items-center gap-2 sm:gap-4 min-h-[4rem] sm:min-h-[4.25rem]">
         <!-- Brand -->
-        <NuxtLink to="/" aria-label="MADKO" class="inline-flex items-center hover:opacity-90 transition-opacity shrink-0">
-          <img src="/logo-light.svg" alt="MADKO" class="h-5 sm:h-7 w-auto dark:hidden select-none" />
-          <img src="/logo-dark.svg" alt="MADKO" class="h-5 sm:h-7 w-auto hidden dark:block select-none" />
+        <NuxtLink to="/" aria-label="Madko Studio" class="inline-flex items-center hover:opacity-90 transition-opacity shrink-0">
+          <img src="/logo-light.svg" alt="Madko Studio" class="h-5 sm:h-7 w-auto dark:hidden select-none" />
+          <img src="/logo-dark.svg" alt="Madko Studio" class="h-5 sm:h-7 w-auto hidden dark:block select-none" />
         </NuxtLink>
 
         <!-- Desktop Navigation -->

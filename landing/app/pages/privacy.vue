@@ -37,13 +37,13 @@ const termsLink = computed(() => {
 
 const seoTitle = () =>
   currentLocale.value === 'en'
-    ? 'Privacy Policy — MADKO'
-    : 'Kebijakan Privasi — MADKO'
+    ? 'Privacy Policy — Madko Studio'
+    : 'Kebijakan Privasi — Madko Studio'
 
 const seoDesc = () =>
   currentLocale.value === 'en'
-    ? 'General Privacy Policy for MADKO and per-app privacy details for MadTools (Live) and MadExtractor (Coming Soon).'
-    : 'Kebijakan Privasi umum Madko serta kebijakan privasi tiap aplikasi: MadTools (Live) dan MadExtractor (Coming Soon).'
+    ? 'General Privacy Policy for Madko Studio and per-app privacy details for MadTools (Live) and MadExtractor (Coming Soon).'
+    : 'Kebijakan Privasi umum Madko Studio serta kebijakan privasi tiap aplikasi: MadTools (Live) dan MadExtractor (Coming Soon).'
 
 useSeoMeta({
   title: seoTitle,

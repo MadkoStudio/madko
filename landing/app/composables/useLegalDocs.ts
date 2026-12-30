@@ -23,29 +23,29 @@ export interface LegalScope {
 export const TERMS_SCOPES: LegalScope[] = [
   {
     id: 'general',
-    name: 'Madko (Umum)',
+    name: 'Madko Studio (Umum)',
     badge: 'Umum',
     band: 'cyan',
     lastUpdated: '9 Desember 2026',
     summary:
-      'Ketentuan umum ini berlaku untuk penggunaan situs utama madko.id serta seluruh aplikasi yang ada di ruang Madko, selain ketentuan khusus yang berlaku pada masing-masing aplikasi.',
+      'Ketentuan umum ini berlaku untuk penggunaan situs utama madko.id serta seluruh aplikasi yang ada di ruang Madko Studio, selain ketentuan khusus yang berlaku pada masing-masing aplikasi.',
     sections: [
       {
         heading: '1. Ruang Lingkup Layanan',
-        body: 'Madko menyediakan berbagai aplikasi untuk mempermudah kebutuhan pengguna. Setiap rilisan di ruang Madko dapat memiliki ketentuan tambahan yang disesuaikan dengan cara kerja dan fitur masing-masing.',
+        body: 'Madko Studio menyediakan berbagai aplikasi untuk mempermudah kebutuhan pengguna. Setiap rilisan di ruang Madko Studio dapat memiliki ketentuan tambahan yang disesuaikan dengan cara kerja dan fitur masing-masing.',
       },
       {
         heading: '2. Penggunaan yang Wajar',
-        body: 'Kamu bebas menggunakan aplikasi Madko untuk keperluan pribadi, belajar, maupun pekerjaan sehari-hari selama digunakan secara wajar.',
+        body: 'Kamu bebas menggunakan aplikasi Madko Studio untuk keperluan pribadi, belajar, maupun pekerjaan sehari-hari selama digunakan secara wajar.',
         points: [
           'Tidak menyalahgunakan layanan untuk aktivitas ilegal, spam, atau distribusi konten berbahaya.',
-          'Tidak mencoba merusak, membanjiri (DDoS), atau mengganggu stabilitas infrastruktur situs Madko.',
+          'Tidak mencoba merusak, membanjiri (DDoS), atau mengganggu stabilitas infrastruktur situs Madko Studio.',
           'Menggunakan aplikasi sesuai batas wajar peramban dan perangkatmu.',
         ],
       },
       {
         heading: '3. Hak Kekayaan Intelektual',
-        body: 'Desain, merek MADKO, kode sumber antarmuka, dan materi visual situs ini adalah milik Madko. Sementara itu, seluruh dokumen, berkas, maupun data yang kamu olah menggunakan aplikasi Madko sepenuhnya tetap menjadi milikmu.',
+        body: 'Desain, merek Madko Studio, kode sumber antarmuka, dan materi visual situs ini adalah milik Madko Studio. Sementara itu, seluruh dokumen, berkas, maupun data yang kamu olah menggunakan aplikasi Madko Studio sepenuhnya tetap menjadi milikmu.',
       },
       {
         heading: '4. Ketersediaan & Penyangkalan',
@@ -53,19 +53,19 @@ export const TERMS_SCOPES: LegalScope[] = [
       },
       {
         heading: '5. Batasan Tanggung Jawab',
-        body: 'Sejauh diizinkan oleh hukum yang berlaku, Madko tidak bertanggung jawab atas kerugian tidak langsung, insidental, maupun kehilangan data atau berkas yang timbul dari penggunaan layanan, kesalahan pemakaian, atau kendala pada perangkat pengguna.',
+        body: 'Sejauh diizinkan oleh hukum yang berlaku, Madko Studio tidak bertanggung jawab atas kerugian tidak langsung, insidental, maupun kehilangan data atau berkas yang timbul dari penggunaan layanan, kesalahan pemakaian, atau kendala pada perangkat pengguna.',
       },
       {
         heading: '6. Tautan & Layanan Pihak Ketiga',
-        body: 'Beberapa halaman atau aplikasi Madko dapat memuat tautan ke situs atau layanan pihak ketiga. Madko tidak mengendalikan isi, ketersediaan, maupun kebijakan dari layanan pihak ketiga tersebut.',
+        body: 'Beberapa halaman atau aplikasi Madko Studio dapat memuat tautan ke situs atau layanan pihak ketiga. Madko Studio tidak mengendalikan isi, ketersediaan, maupun kebijakan dari layanan pihak ketiga tersebut.',
       },
       {
         heading: '7. Pembaruan Ketentuan',
-        body: 'Ketentuan ini dapat diperbarui sewaktu-waktu seiring bertambahnya aplikasi baru di ekosistem Madko. Tanggal pembaruan terbaru selalu dicantumkan di bagian atas halaman ini.',
+        body: 'Ketentuan ini dapat diperbarui sewaktu-waktu seiring bertambahnya aplikasi baru di ekosistem Madko Studio. Tanggal pembaruan terbaru selalu dicantumkan di bagian atas halaman ini.',
       },
       {
         heading: '8. Kontak',
-        body: 'Jika kamu memiliki pertanyaan mengenai ketentuan ini, laporan bug, atau masukan terkait layanan Madko, silakan hubungi kami melalui email di madkostudio@gmail.com.',
+        body: 'Jika kamu memiliki pertanyaan mengenai ketentuan ini, laporan bug, atau masukan terkait layanan Madko Studio, silakan hubungi kami melalui email di madkostudio@gmail.com.',
       },
     ],
   },
@@ -82,7 +82,7 @@ export const TERMS_SCOPES: LegalScope[] = [
     sections: [
       {
         heading: '1. Pemrosesan Lokal di Perangkat',
-        body: 'MadTools menjalankan modul WebAssembly langsung di memori peramban perangkatmu. Tidak ada unggahan berkas ke server Madko selama proses menggabungkan, memisahkan, kompres, konversi, maupun tanda tangan PDF.',
+        body: 'MadTools menjalankan modul WebAssembly langsung di memori peramban perangkatmu. Tidak ada unggahan berkas ke server Madko Studio selama proses menggabungkan, memisahkan, kompres, konversi, maupun tanda tangan PDF.',
       },
       {
         heading: '2. Kepemilikan & Tanggung Jawab Dokumen',
@@ -139,16 +139,16 @@ export const TERMS_SCOPES: LegalScope[] = [
 export const PRIVACY_SCOPES: LegalScope[] = [
   {
     id: 'general',
-    name: 'Madko (Umum)',
+    name: 'Madko Studio (Umum)',
     badge: 'Umum',
     band: 'cyan',
     lastUpdated: '9 Desember 2026',
     summary:
-      'Madko dibangun dengan tujuan untuk memudahkan pengguna serta menghormati privasi, dengan menghadirkan pengalaman yang praktis, transparan, dan tanpa pelacakan iklan yang mengganggu.',
+      'Madko Studio dibangun dengan tujuan untuk memudahkan pengguna serta menghormati privasi, dengan menghadirkan pengalaman yang praktis, transparan, dan tanpa pelacakan iklan yang mengganggu.',
     sections: [
       {
         heading: '1. Akses Praktis & Minim Data',
-        body: 'Halaman utama madko.id dan layanan yang tidak memerlukan akun (seperti MadTools) dapat langsung dipakai tanpa registrasi. Jika ada layanan Madko yang memerlukan akun atau login, kami hanya meminta data yang memang dibutuhkan untuk menjalankan fitur tersebut.',
+        body: 'Halaman utama madko.id dan layanan yang tidak memerlukan akun (seperti MadTools) dapat langsung dipakai tanpa registrasi. Jika ada layanan Madko Studio yang memerlukan akun atau login, kami hanya meminta data yang memang dibutuhkan untuk menjalankan fitur tersebut.',
       },
       {
         heading: '2. Preferensi di Perangkatmu',
@@ -159,8 +159,8 @@ export const PRIVACY_SCOPES: LegalScope[] = [
         ],
       },
       {
-        heading: '3. Tautan ke Aplikasi & Layanan Madko',
-        body: 'Setiap aplikasi atau proyek di ruang Madko (seperti tools.madko.id) memiliki bagian Kebijakan Privasi masing-masing agar kamu tahu persis bagaimana datamu ditangani.',
+        heading: '3. Tautan ke Aplikasi & Layanan Madko Studio',
+        body: 'Setiap aplikasi atau proyek di ruang Madko Studio (seperti tools.madko.id) memiliki bagian Kebijakan Privasi masing-masing agar kamu tahu persis bagaimana datamu ditangani.',
       },
       {
         heading: '4. Data Teknis Infrastruktur & Pihak Ketiga',
@@ -172,7 +172,7 @@ export const PRIVACY_SCOPES: LegalScope[] = [
       },
       {
         heading: '6. Pembaruan Kebijakan Privasi',
-        body: 'Kebijakan privasi ini dapat diperbarui sewaktu-waktu mengikuti perkembangan layanan Madko. Tanggal pembaruan terbaru selalu ditampilkan di bagian atas dokumen ini.',
+        body: 'Kebijakan privasi ini dapat diperbarui sewaktu-waktu mengikuti perkembangan layanan Madko Studio. Tanggal pembaruan terbaru selalu ditampilkan di bagian atas dokumen ini.',
       },
       {
         heading: '7. Kontak Privasi',
@@ -195,7 +195,7 @@ export const PRIVACY_SCOPES: LegalScope[] = [
         heading: '1. Nol Unggahan Berkas (Zero-Upload)',
         body: 'Saat kamu menggabungkan, memisahkan, mengompres, mengonversi, atau menandatangani PDF di MadTools, seluruh proses berjalan di memori browser menggunakan WebAssembly.',
         points: [
-          'Berkas PDF, Word, Excel, atau gambar tidak pernah dikirim melalui internet ke server Madko.',
+          'Berkas PDF, Word, Excel, atau gambar tidak pernah dikirim melalui internet ke server Madko Studio.',
           'Kami tidak dapat melihat, membaca, menyimpan, atau menyalin isi dokumenmu.',
         ],
       },
@@ -240,7 +240,7 @@ export const PRIVACY_SCOPES: LegalScope[] = [
         body: 'MadExtractor menggunakan Google Play Billing untuk memproses peningkatan opsional ke fitur Pro maupun paket dukungan.',
         points: [
           'Data riwayat pembelian (Purchase history) diproses oleh Google Play Billing dengan enkripsi dalam transmisi semata-mata untuk memverifikasi status Pro dan tidak dibagikan ke pihak lain.',
-          'Transaksi pembayaran dan catatan pembelian dikelola oleh Google Play sesuai Kebijakan Privasi Google. Madko tidak menerima atau menyimpan nomor kartu kredit maupun detail rekening bank milikmu.',
+          'Transaksi pembayaran dan catatan pembelian dikelola oleh Google Play sesuai Kebijakan Privasi Google. Madko Studio tidak menerima atau menyimpan nomor kartu kredit maupun detail rekening bank milikmu.',
         ],
       },
       {
@@ -258,29 +258,29 @@ export const PRIVACY_SCOPES: LegalScope[] = [
 export const TERMS_SCOPES_EN: LegalScope[] = [
   {
     id: 'general',
-    name: 'Madko (General)',
+    name: 'Madko Studio (General)',
     badge: 'General',
     band: 'cyan',
     lastUpdated: 'December 9, 2026',
     summary:
-      'These general terms apply to using the main madko.id website and all web apps, games, and digital projects in the Madko space, alongside specific terms for each individual app.',
+      'These general terms apply to using the main madko.id website and all web apps, games, and digital projects in the Madko Studio space, alongside specific terms for each individual app.',
     sections: [
       {
         heading: '1. Scope of Services',
-        body: 'Madko provides various apps for everyday needs. Each release in the Madko space may have additional terms tailored to how it works and its features.',
+        body: 'Madko Studio provides various apps for everyday needs. Each release in the Madko Studio space may have additional terms tailored to how it works and its features.',
       },
       {
         heading: '2. Fair Use',
-        body: 'You are free to use Madko apps for personal, study, or daily work purposes as long as they are used reasonably.',
+        body: 'You are free to use Madko Studio apps for personal, study, or daily work purposes as long as they are used reasonably.',
         points: [
           'Do not misuse the services for illegal activities, spam, or distributing harmful content.',
-          'Do not attempt to damage, flood (DDoS), or disrupt the stability of Madko’s infrastructure.',
+          'Do not attempt to damage, flood (DDoS), or disrupt the stability of Madko Studio’s infrastructure.',
           'Use the apps within the reasonable limits of your browser and device.',
         ],
       },
       {
         heading: '3. Intellectual Property',
-        body: 'The design, MADKO brand, interface source code, and visual assets of this site belong to Madko. Meanwhile, all documents, files, and data you process using Madko apps remain 100% yours.',
+        body: 'The design, Madko Studio brand, interface source code, and visual assets of this site belong to Madko Studio. Meanwhile, all documents, files, and data you process using Madko Studio apps remain 100% yours.',
       },
       {
         heading: '4. Availability & Disclaimer',
@@ -288,19 +288,19 @@ export const TERMS_SCOPES_EN: LegalScope[] = [
       },
       {
         heading: '5. Limitation of Liability',
-        body: 'To the extent permitted by applicable law, Madko is not liable for any indirect or incidental damages, or loss of data or files arising from the use of our services, user error, or issues on the user’s device.',
+        body: 'To the extent permitted by applicable law, Madko Studio is not liable for any indirect or incidental damages, or loss of data or files arising from the use of our services, user error, or issues on the user’s device.',
       },
       {
         heading: '6. Third-Party Links & Services',
-        body: 'Some Madko pages or apps may contain links to third-party websites or services. Madko does not control the content, availability, or policies of those third-party services.',
+        body: 'Some Madko Studio pages or apps may contain links to third-party websites or services. Madko Studio does not control the content, availability, or policies of those third-party services.',
       },
       {
         heading: '7. Updates to Terms',
-        body: 'These terms may be updated from time to time as new apps join the Madko ecosystem. The latest update date is always listed at the top of this page.',
+        body: 'These terms may be updated from time to time as new apps join the Madko Studio ecosystem. The latest update date is always listed at the top of this page.',
       },
       {
         heading: '8. Contact',
-        body: 'If you have any questions about these terms, bug reports, or feedback regarding Madko services, please contact us by email at madkostudio@gmail.com.',
+        body: 'If you have any questions about these terms, bug reports, or feedback regarding Madko Studio services, please contact us by email at madkostudio@gmail.com.',
       },
     ],
   },
@@ -317,7 +317,7 @@ export const TERMS_SCOPES_EN: LegalScope[] = [
     sections: [
       {
         heading: '1. Local Processing on Your Device',
-        body: 'MadTools runs WebAssembly modules directly in your device browser memory. No files are uploaded to Madko servers while merging, splitting, compressing, converting, or signing PDFs.',
+        body: 'MadTools runs WebAssembly modules directly in your device browser memory. No files are uploaded to Madko Studio servers while merging, splitting, compressing, converting, or signing PDFs.',
       },
       {
         heading: '2. Document Ownership & Responsibility',
@@ -374,16 +374,16 @@ export const TERMS_SCOPES_EN: LegalScope[] = [
 export const PRIVACY_SCOPES_EN: LegalScope[] = [
   {
     id: 'general',
-    name: 'Madko (General)',
+    name: 'Madko Studio (General)',
     badge: 'General',
     band: 'cyan',
     lastUpdated: 'December 9, 2026',
     summary:
-      'Madko is built to make things easy for users while respecting privacy—delivering a practical, transparent experience without intrusive ad tracking.',
+      'Madko Studio is built to make things easy for users while respecting privacy—delivering a practical, transparent experience without intrusive ad tracking.',
     sections: [
       {
         heading: '1. Practical Access & Minimal Data',
-        body: 'The main madko.id site and services that do not require an account (such as MadTools) can be used directly without registration. If a Madko service requires an account or login, we only ask for the data strictly needed to run that feature.',
+        body: 'The main madko.id site and services that do not require an account (such as MadTools) can be used directly without registration. If a Madko Studio service requires an account or login, we only ask for the data strictly needed to run that feature.',
       },
       {
         heading: '2. Preferences on Your Device',
@@ -394,8 +394,8 @@ export const PRIVACY_SCOPES_EN: LegalScope[] = [
         ],
       },
       {
-        heading: '3. Links to Madko Apps & Services',
-        body: 'Each app or project in the Madko space (such as tools.madko.id) has its own Privacy Policy section so you know exactly how your data is handled.',
+        heading: '3. Links to Madko Studio Apps & Services',
+        body: 'Each app or project in the Madko Studio space (such as tools.madko.id) has its own Privacy Policy section so you know exactly how your data is handled.',
       },
       {
         heading: '4. Infrastructure & Third-Party Technical Data',
@@ -407,7 +407,7 @@ export const PRIVACY_SCOPES_EN: LegalScope[] = [
       },
       {
         heading: '6. Privacy Policy Updates',
-        body: 'This privacy policy may be updated from time to time as Madko services evolve. The latest update date is always displayed at the top of this document.',
+        body: 'This privacy policy may be updated from time to time as Madko Studio services evolve. The latest update date is always displayed at the top of this document.',
       },
       {
         heading: '7. Privacy Contact',
@@ -430,7 +430,7 @@ export const PRIVACY_SCOPES_EN: LegalScope[] = [
         heading: '1. Zero-Upload File Processing',
         body: 'When you merge, split, compress, convert, or sign PDFs in MadTools, everything runs inside your browser memory using WebAssembly.',
         points: [
-          'PDF, Word, Excel, or image files are never sent over the internet to Madko servers.',
+          'PDF, Word, Excel, or image files are never sent over the internet to Madko Studio servers.',
           'We cannot view, read, store, or copy the contents of your documents.',
         ],
       },
@@ -475,7 +475,7 @@ export const PRIVACY_SCOPES_EN: LegalScope[] = [
         body: 'MadExtractor uses Google Play Billing to process optional Pro upgrades and support passes.',
         points: [
           'Purchase history is processed by Google Play Billing with encryption in transit solely for app functionality (verifying Pro status) and is not shared with other parties.',
-          'Payment transactions and purchase records are handled securely by Google Play in accordance with Google’s Privacy Policy. Madko never receives or stores your credit card or banking details.',
+          'Payment transactions and purchase records are handled securely by Google Play in accordance with Google’s Privacy Policy. Madko Studio never receives or stores your credit card or banking details.',
         ],
       },
       {

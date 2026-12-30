@@ -9,8 +9,8 @@ const { t } = useLanguage()
         <!-- Col 1: Brand & Spectrum -->
         <div class="lg:col-span-4 space-y-3">
           <div class="inline-flex items-center">
-            <img src="/logo-light.svg" alt="MADKO" class="h-6 w-auto dark:hidden select-none" />
-            <img src="/logo-dark.svg" alt="MADKO" class="h-6 w-auto hidden dark:block select-none" />
+            <img src="/logo-light.svg" alt="Madko Studio" class="h-6 w-auto dark:hidden select-none" />
+            <img src="/logo-dark.svg" alt="Madko Studio" class="h-6 w-auto hidden dark:block select-none" />
           </div>
           <p class="max-w-sm text-sm leading-relaxed text-muted dark:text-slate-400">
             {{ t('footer.desc') }}
@@ -81,7 +81,7 @@ const { t } = useLanguage()
       </div>
 
       <div class="mt-12 pt-6 border-t border-line/60 dark:border-ink-border text-xs sm:text-sm text-muted dark:text-slate-400 flex flex-col sm:flex-row justify-between gap-2">
-        <span>© 2026 Madko.</span>
+        <span>© 2026 Madko Studio.</span>
         <div class="flex items-center gap-4">
           <NuxtLink to="/terms" class="hover:text-ink dark:hover:text-white transition-colors">{{ t('footer.termsShort') }}</NuxtLink>
           <NuxtLink to="/privacy" class="hover:text-ink dark:hover:text-white transition-colors">{{ t('footer.privacyShort') }}</NuxtLink>

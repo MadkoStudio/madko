@@ -12,13 +12,13 @@ function onSelectProduct(id: string) {
 
 const seoTitle = () =>
   currentLocale.value === 'en'
-    ? 'MADKO — Creative Space for Web Apps, Utilities & Digital Experiments'
-    : 'MADKO — Ruang Aplikasi Web, Utilitas Praktis, & Eksperimen Digital'
+    ? 'Madko Studio — Creative Space for Web Apps, Utilities & Digital Experiments'
+    : 'Madko Studio — Ruang Aplikasi Web, Utilitas Praktis, & Eksperimen Digital'
 
 const seoDesc = () =>
   currentLocale.value === 'en'
-    ? 'MADKO is home to practical web apps built to make things easy while respecting privacy—starting with MadTools (Live) and MadExtractor (Coming Soon).'
-    : 'MADKO adalah rumah bagi berbagai aplikasi web praktis yang menghormati privasi—mulai dari MadTools (Live) hingga MadExtractor (Coming Soon).'
+    ? 'Madko Studio is home to practical web apps built to make things easy while respecting privacy—starting with MadTools (Live) and MadExtractor (Coming Soon).'
+    : 'Madko Studio adalah rumah bagi berbagai aplikasi web praktis yang menghormati privasi—mulai dari MadTools (Live) hingga MadExtractor (Coming Soon).'
 
 useSeoMeta({
   title: seoTitle,
@@ -41,13 +41,15 @@ useHead({
         '@graph': [
           {
             '@type': 'Organization',
-            name: 'MADKO',
+            name: 'Madko Studio',
+            alternateName: 'Madko',
             url: 'https://madko.id',
             logo: 'https://madko.id/apple-touch-icon.png',
+            email: 'madkostudio@gmail.com',
           },
           {
             '@type': 'WebSite',
-            name: 'MADKO',
+            name: 'Madko Studio',
             url: 'https://madko.id',
             inLanguage: ['id-ID', 'en-US'],
           },

@@ -99,13 +99,13 @@ onUnmounted(() => {
 
 const seoTitle = () =>
   currentLocale.value === 'en'
-    ? 'Products & Apps Catalog — MADKO'
-    : 'Katalog Aplikasi & Proyek — MADKO'
+    ? 'Products & Apps Catalog — Madko Studio'
+    : 'Katalog Aplikasi & Proyek — Madko Studio'
 
 const seoDesc = () =>
   currentLocale.value === 'en'
-    ? 'Explore Madko apps and projects: MadTools for 100% local browser PDF & document tools (Live) and MadExtractor for smart archive extraction (Coming Soon).'
-    : 'Jelajahi aplikasi dan proyek dari Madko: MadTools untuk olah PDF & konversi dokumen 100% lokal di browser (Live) dan MadExtractor (Coming Soon).'
+    ? 'Explore Madko Studio apps and projects: MadTools for 100% local browser PDF & document tools (Live) and MadExtractor for smart archive extraction (Coming Soon).'
+    : 'Jelajahi aplikasi dan proyek dari Madko Studio: MadTools untuk olah PDF & konversi dokumen 100% lokal di browser (Live) dan MadExtractor (Coming Soon).'
 
 useSeoMeta({
   title: seoTitle,
@@ -126,7 +126,7 @@ useHead({
       innerHTML: JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'CollectionPage',
-        name: 'Katalog Aplikasi & Proyek — MADKO',
+        name: 'Katalog Aplikasi & Proyek — Madko Studio',
         url: 'https://madko.id/products',
         mainEntity: {
           '@type': 'ItemList',

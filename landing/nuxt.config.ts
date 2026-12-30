@@ -12,7 +12,7 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      title: 'MADKO — ruang aplikasi, game, & eksperimen digital',
+      title: 'Madko Studio — ruang aplikasi, game, & eksperimen digital',
       htmlAttrs: {
         lang: 'id',
       },
@@ -21,16 +21,16 @@ export default defineNuxtConfig({
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         {
           name: 'description',
-          content: 'MADKO adalah rumah bagi berbagai aplikasi — mulai dari MadTools (Live) hingga MadExtractor (Coming Soon).',
+          content: 'Madko Studio adalah rumah bagi berbagai aplikasi — mulai dari MadTools (Live) hingga MadExtractor (Coming Soon).',
         },
         { name: 'theme-color', content: '#1D9BF0' },
         { name: 'robots', content: 'index, follow' },
-        { property: 'og:site_name', content: 'MADKO' },
+        { property: 'og:site_name', content: 'Madko Studio' },
         { property: 'og:type', content: 'website' },
         { property: 'og:image', content: 'https://madko.id/og-image.png' },
         { property: 'og:image:width', content: '1200' },
         { property: 'og:image:height', content: '630' },
-        { property: 'og:image:alt', content: 'MADKO — ruang aplikasi, utilitas praktis, & eksperimen digital' },
+        { property: 'og:image:alt', content: 'Madko Studio — ruang aplikasi, utilitas praktis, & eksperimen digital' },
         { name: 'twitter:card', content: 'summary_large_image' },
         { name: 'twitter:image', content: 'https://madko.id/og-image.png' },
       ],
